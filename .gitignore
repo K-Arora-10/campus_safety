@@ -1,0 +1,92 @@
+# ---------------------------
+# PYTHON
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ---------------------------
+# VIRTUAL ENVIRONMENTS
+# ---------------------------
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# ---------------------------
+# JUPYTER NOTEBOOKS
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# DATASETS / CHECKPOINTS
+# (Avoid pushing heavy files)
+# ---------------------------
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+*.npz
+*.npy
+*.h5
+*.pkl
+*.pickle
+
+# If you want a folder but ignore contents:
+# data/* 
+# !data/.gitkeep
+
+# ---------------------------
+# MODEL WEIGHTS
+# ---------------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.pb
+
+# ---------------------------
+# LOGS & TRAINING OUTPUTS
+# ---------------------------
+logs/
+runs/
+tensorboard/
+events.out.tfevents.*
+wandb/
+mlruns/
+
+# ---------------------------
+# IMAGES / FIGURES
+# ---------------------------
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# ---------------------------
+# OS FILES
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# IDE / EDITOR
+# ---------------------------
+.vscode/
+.idea/
+*.iml
+
+# ---------------------------
+# CACHE
+# ---------------------------
+.cache/
+__cache__/
